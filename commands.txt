@@ -1,0 +1,21 @@
+git clone https://github.com/PRINCE-code-ux/vending_machine.git - clone my fork to the computer
+cd vending_machine - go to the project folder
+git branch -a - show local and remote branches
+git checkout home_work_25 - switch to the working branch
+git status - check changed and untracked files
+git add src/exceptions - stage the new exception classes
+git commit -m "Added payment exceptions" - save the staged changes
+git add src/payment/MoneyAcceptor.java - stage the money acceptor interface
+git commit -m "Added MoneyAcceptor interface" - save the staged changes
+git mv src/model/CoinAcceptor.java src/payment/CoinAcceptor.java - move CoinAcceptor to the payment package
+git add src/payment/CoinAcceptor.java - stage the changed CoinAcceptor
+git commit -m "Moved CoinAcceptor to payment package and implemented MoneyAcceptor" - save the staged changes
+git add src/payment/CardAcceptor.java - stage the card acceptor
+git commit -m "Added card acceptor with one-time password" - save the staged changes
+git add src/AppRunner.java - stage the changed AppRunner
+git commit -m "Used MoneyAcceptor in AppRunner and added payment method choice" - save the staged changes
+git log --oneline - check the commit history
+git push origin home_work_25 - send the branch to GitHub
+git checkout master - switch to master
+git merge home_work_25 - merge the work branch into master
+git push origin master - send master to GitHub
